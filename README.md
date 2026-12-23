@@ -50,7 +50,7 @@ Published to both registries so either ecosystem can consume it:
 
 ```bash
 deno add jsr:@bounded-systems/verbspec-mcp        # Deno / JSR-native
-npm install @bounded-systems/verbspec-mcp         # Node / npm (+ Bun)
+npx jsr add @bounded-systems/verbspec-mcp         # Node / npm (+ Bun)
 ```
 
 `@modelcontextprotocol/sdk` is a normal dependency; `@bounded-systems/verbspec`
