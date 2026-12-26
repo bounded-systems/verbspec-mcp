@@ -46,7 +46,7 @@ core; use the base alone to expose any live verb registry as tools.
 
 ## Install
 
-Published to both registries so either ecosystem can consume it:
+Published to JSR so either ecosystem can consume it:
 
 ```bash
 deno add jsr:@bounded-systems/verbspec-mcp        # Deno / JSR-native
