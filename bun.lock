@@ -9,6 +9,7 @@
         "zod": "^4.6.7",
       },
       "devDependencies": {
+        "@bounded-systems/seam-check": "npm:@jsr/bounded-systems__seam-check@^0.1.0",
         "@bounded-systems/verbspec": "npm:@jsr/bounded-systems__verbspec@^0.3.1",
         "@types/bun": "^1.5.0",
         "typescript": "^7.1.2",
@@ -22,6 +23,8 @@
     },
   },
   "packages": {
+    "@bounded-systems/seam-check": ["@jsr/bounded-systems__seam-check@0.1.0", "https://npm.jsr.io/~/11/@jsr/bounded-systems__seam-check/0.1.0.tgz", {}, "sha512-nFzH7o19uIBF7BfJrly668AkynjdZ99Qk6pVRoOsf7/9M5vtKK7emI+B2jDFMSMyqZvVuILWKXz7tFs2vD1/LA=="],
+
     "@bounded-systems/verbspec": ["@jsr/bounded-systems__verbspec@0.3.1", "https://npm.jsr.io/~/11/@jsr/bounded-systems__verbspec/0.3.1.tgz", { "dependencies": { "zod": "^4.4.3" } }, "sha512-PykdqLeXDO6MI/AE7KOTt8Fvy8Tm5jUYuZYbGjWggIsuFnqujQYYB6UWC79YFaGdzVu0MNkftCCvF9yCQv9nMQ=="],
 
     "@hono/node-server": ["@hono/node-server@2.1.1", "", { "peerDependencies": { "hono": "^4" } }, "sha512-ELuehkj5VCBdgEw9zs+ivkKwyzzUCSQuE96YmiPvn1ECBoZCczbFXJLeEGMTYjphP6gydh4pHMqEYPVMYUVgQg=="],
